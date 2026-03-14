@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-oswald: "Oswald", sans-serif;
+  --font-condensed: "Roboto Condensed", sans-serif;
+
+  --color-mitolyn-blue-900: #004a99;
+  --color-mitolyn-blue-600: #0066cc;
+  --color-mitolyn-blue-500: #007bff;
+  --color-mitolyn-orange-500: #d97706;
+  --color-mitolyn-orange-400: #f59e0b;
+  --color-mitolyn-teal: #17a2b8;
+  --color-mitolyn-red: #dc3545;
+  --color-mitolyn-pink: #e83e8c;
+  --color-mitolyn-cyan: #0dcaf0;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-gray-900;
+    background-color: #ffffff;
+  }
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 50%, #f9fafb 0%, #e5e7eb 100%);
+}
+
+.text-gradient-multi {
+  background: linear-gradient(to right, #2563eb, #10b981, #f59e0b, #ef4444, #8b5cf6, #3b82f6, #10b981);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.buy-btn-gradient {
+  background: linear-gradient(to bottom, #ffea00, #ffc107);
+  border-bottom: 4px solid #d39e00;
+}
+.buy-btn-gradient:hover {
+  background: linear-gradient(to bottom, #fff033, #ffcd38);
+}
+
+.package-card-popular {
+  transform: scale(1.05);
+  z-index: 10;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.orange-header-arrow {
+  position: relative;
+}
+.orange-header-arrow::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 25px solid transparent;
+  border-right: 25px solid transparent;
+  border-top: 20px solid #d97706;
+  z-index: 20;
+}
+
+.package-card-bg {
+  background-color: #fffde7;
+}
+
+.yellow-underline {
+  text-decoration: underline;
+  text-decoration-color: #ffc107;
+  text-decoration-thickness: 3px;
+}
